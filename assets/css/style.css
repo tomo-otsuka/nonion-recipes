@@ -678,3 +678,57 @@ hr {
   color: var(--accent-dashi);
 }
 
+/* Legal / Disclaimer */
+.footer-disclaimer {
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0.85;
+}
+
+.legal-page {
+  max-width: 760px;
+  margin: 0 auto 2rem;
+}
+
+.legal-updated {
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: -0.4rem;
+  margin-bottom: 2rem;
+}
+
+.legal-callout,
+.legal-card {
+  background: var(--card-bg);
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 14px;
+  padding: 1.4rem 1.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.legal-callout {
+  border-left: 4px solid var(--accent-dashi);
+}
+
+.legal-callout h2,
+.legal-card h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.legal-callout p:last-child,
+.legal-card p:last-child {
+  margin-bottom: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .legal-callout,
+  .legal-card {
+    border-color: rgba(255,255,255,0.08);
+  }
+}
+
